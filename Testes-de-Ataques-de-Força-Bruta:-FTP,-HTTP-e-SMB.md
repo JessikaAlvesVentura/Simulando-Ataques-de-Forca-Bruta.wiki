@@ -1,6 +1,6 @@
 O intuito dessas simulações é mostrar, de forma simples, como é possível realizar ataques de invasão e/ou vazamento de logins e senhas, utilizando wordlists criadas ou usando listas vazadas de senhas comuns mais utilizadas.
 
-Antes de iniciar os testes de ataques, instalamos o metasploitable e o kali linux e realizamos as configurações necessárias para seguir com o intuito do aprendizado. No metasploitable, foi possível verificar o IP que cada aluno usaria. E, através do kali linux, utilizamos a ferramenta Medusa para seguir com os testes.
+Antes de iniciar os testes de ataques, instalei o metasploitable e o kali linux e realizei as configurações necessárias para seguir com o intuito do aprendizado. No metasploitable, foi possível verificar o IP utilizado. E, através do kali linux, utilizei a ferramenta Medusa para seguir com os testes.
 
 Antes de iniciar, foi necessário criar arquivos .txt para que pudéssemos usar na simulação, arquivos estes contendo logins e senhas simples e fáceis.
 
@@ -9,7 +9,7 @@ E para o SMB os arquivos 'enum4_output.txt', 'smb_users.txt' e 'senhas_spray.txt
 
 <img width="675" height="99" alt="Arquivos_txt_criados" src="https://github.com/user-attachments/assets/7831749f-fe26-41d3-92f9-7a816064efa8" />
 
-Após a criação dos arquivos, foi realizados testes:
+Após a criação dos arquivos, foi realizados as simulações:
 
 FTP:
 
@@ -32,4 +32,4 @@ Validação da simulação do SMB:
 <img width="744" height="373" alt="Validacao_ataque_SMB" src="https://github.com/user-attachments/assets/a55a9963-5873-4859-a2bc-2016190f5d12" />
 
 
-Com os testes de ataques feitos, aprendemos que é simples e fácil descobrir logins e senhas se as mesmas não forem fortes/indecifráveis o suficiente e aprendemos a importância de ter múltiplos fatores de validação para não termos dados vazados e/ou termos nossas contas invadidas.
+Com os testes de ataques feitos, entendemos que é simples e fácil descobrir logins e senhas se as mesmas não forem fortes/indecifráveis o suficiente e aprendemos a importância de ter múltiplos fatores de validação para não termos dados vazados e/ou termos nossas contas invadidas.
