@@ -1,6 +1,10 @@
-Antes de iniciar os testes de ataques, foi necessário criar arquivos .txt para que pudéssemos usar como wordlist para simulação.
+O intuito dessas simulações é mostrar, de forma simples, como é possível realizar ataques de invasão e/ou vazamento de logins e senhas, utilizando wordlists criadas ou usando listas vazadas de senhas comuns mais utilizadas.
 
-Para o FTP e HTTP foi criado os arquivos 'users.txt' e 'pass.txt'
+Antes de iniciar os testes de ataques, instalamos o metasploitable e o kali linux e realizamos as configurações necessárias para seguir com o intuito do aprendizado. No metasploitable, foi possível verificar o IP que cada aluno usaria. E, através do kali linux, utilizamos a ferramenta Medusa para seguir com os testes.
+
+Antes de iniciar, foi necessário criar arquivos .txt para que pudéssemos usar na simulação, arquivos estes contendo logins e senhas simples e fáceis.
+
+Para o FTP e HTTP foram criados os arquivos 'users.txt' e 'pass.txt'
 E para o SMB os arquivos 'enum4_output.txt', 'smb_users.txt' e 'senhas_spray.txt', conforme mostrado no ls do print abaixo:
 
 <img width="675" height="99" alt="Arquivos_txt_criados" src="https://github.com/user-attachments/assets/7831749f-fe26-41d3-92f9-7a816064efa8" />
